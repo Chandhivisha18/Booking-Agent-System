@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+peewee
+psycopg2-binary
+python-dotenv
+streamlit
+requests
+sentence-transformers
+chromadb
+ollama
+pytest
+httpx

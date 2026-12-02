@@ -1,0 +1,51 @@
+EQUIPMENT RENTAL
+
+SECTION: BADMINTON EQUIPMENT
+
+Badminton racket:
+- INR 50 per racket per session.
+
+Shuttlecock:
+- INR 20 each.
+
+
+SECTION: FOOTBALL EQUIPMENT
+
+Football:
+- INR 100 per session.
+
+Deposit:
+- INR 500 deposit is required.
+- The deposit is refunded when the football is returned.
+
+
+SECTION: TENNIS EQUIPMENT
+
+Tennis racket:
+- INR 100 per racket per session.
+
+Tennis balls:
+- INR 150 per can.
+- Each can contains 3 balls.
+
+
+SECTION: EQUIPMENT RESERVATION
+
+Equipment can be reserved in advance while booking a facility slot.
+
+Equipment can also be rented when the customer arrives at the facility.
+
+Equipment rented on arrival is subject to availability.
+
+
+SECTION: EQUIPMENT RETURN
+
+All rented equipment must be returned at the facility reception
+immediately after the session.
+
+
+SECTION: DAMAGED EQUIPMENT
+
+Customers are responsible for rented equipment.
+
+Damaged equipment will be charged at replacement cost.

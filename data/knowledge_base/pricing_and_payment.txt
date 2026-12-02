@@ -1,0 +1,85 @@
+PRICING AND PAYMENT
+
+SECTION: BADMINTON PRICING
+
+Badminton Court 1 and Badminton Court 2 cost INR 300 per hour.
+
+The base hourly rate is INR 300.
+
+Peak-hour surcharge:
+- Peak hours are 6:00 PM to 9:00 PM on weekdays.
+- All day on weekends.
+- Peak-hour bookings have a 10% surcharge on the base hourly rate.
+
+Member discount:
+- Active members receive a flat 15% discount on bookings.
+- The membership discount is automatically applied at checkout.
+
+
+SECTION: TENNIS PRICING
+
+Tennis Court 1 costs INR 500 per hour.
+
+The base hourly rate is INR 500.
+
+Peak-hour surcharge:
+- Peak hours are 6:00 PM to 9:00 PM on weekdays.
+- All day on weekends.
+- Peak-hour bookings have a 10% surcharge.
+
+
+SECTION: FOOTBALL TURF PRICING
+
+Football Turf A costs INR 1200 per hour.
+
+Minimum booking duration:
+- The minimum booking duration is 60 minutes.
+- Most football turf bookings are 90 minutes.
+
+Peak-hour surcharge:
+- Peak hours are 6:00 PM to 9:00 PM on weekdays.
+- All day on weekends.
+- Peak-hour bookings have a 10% surcharge.
+
+
+SECTION: MULTIPURPOSE ROOM PRICING
+
+The Multipurpose Room costs INR 800 per hour.
+
+For events, the minimum booking duration is 2 hours.
+
+Peak-hour surcharge rules apply according to the facility's peak-hour policy.
+
+
+SECTION: PAYMENT METHODS
+
+Customers can pay:
+1. Online at the time of booking.
+2. In cash at the facility reception before the session starts.
+
+
+SECTION: MEMBER DISCOUNT
+
+Customers with an active membership receive a flat 15% discount on all bookings.
+
+The discount is automatically applied at checkout.
+
+The membership discount does not apply to equipment rental.
+
+
+SECTION: PRICE CALCULATION
+
+For a normal booking:
+
+Final price = Base booking price + applicable surcharge - applicable discount
+
+Peak-hour surcharge = 10% of base hourly rate.
+
+Member discount = 15% of the applicable booking price according to the
+membership discount policy.
+
+The exact final price should be calculated based on:
+- Facility
+- Booking duration
+- Peak/off-peak period
+- Membership status

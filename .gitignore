@@ -1,0 +1,26 @@
+@"
+.env
+.env.*
+!.env.example
+
+venv/
+.venv/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+chroma_db/
+**/chroma_db/
+
+*.wav
+*.log
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore
+data/customers.csv
+data/bookings_seed.json

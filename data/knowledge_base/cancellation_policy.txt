@@ -1,0 +1,63 @@
+CANCELLATION AND RESCHEDULING POLICY
+
+SECTION: FREE CANCELLATION
+
+A booking can be cancelled free of charge if the cancellation is made
+at least 2 hours before the slot start time.
+
+Eligible cancellations are refundable.
+
+
+SECTION: LATE CANCELLATION
+
+A cancellation made within 2 hours of the slot start time is considered
+a late cancellation.
+
+Late cancellations are non-refundable.
+
+
+SECTION: RESCHEDULING
+
+A booking can be rescheduled once.
+
+Rescheduling is subject to slot availability.
+
+The rescheduling request must be made at least 2 hours before the
+original slot start time.
+
+A booking cannot be rescheduled more than once under this policy.
+
+
+SECTION: NO-SHOW
+
+A no-show occurs when the customer does not cancel the booking and
+does not attend the booked session.
+
+No-shows are treated the same as late cancellations.
+
+No-shows are non-refundable.
+
+
+SECTION: REFUNDS
+
+Eligible refunds are processed within 3-5 business days.
+
+Refunds are returned to the original payment method.
+
+
+SECTION: CANCELLATION DECISION LOGIC
+
+IF cancellation_time >= 2 hours before slot_start_time:
+    cancellation is eligible for free cancellation.
+
+IF cancellation_time < 2 hours before slot_start_time:
+    cancellation is non-refundable.
+
+IF customer wants to reschedule:
+    maximum reschedules = 1
+    availability is required
+    request must be at least 2 hours before original slot start time.
+
+IF customer does not cancel AND does not attend:
+    booking is treated as a no-show
+    refund = not eligible
